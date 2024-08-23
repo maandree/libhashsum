@@ -315,6 +315,13 @@ struct libhashsum_hasher {
 	 * Update the hash state given it's final
 	 * input data
 	 * 
+	 * Regardless of the algorithm's standard, the function
+	 * will takes the lower bits from `data[bytes]`, if
+	 * `extra_bits > 0` and use the for the additional bits;
+	 * the least significant bit will be used as the first
+	 * bit and the most significant bit will be used as the
+	 * last bit
+	 * 
 	 * @param   this        The object containing this function pointer
 	 * @param   data        The new input data, the function may rewrite it's content
 	 * @param   bytes       The number of bytes available in `data` for reading
@@ -332,6 +339,13 @@ struct libhashsum_hasher {
 	/**
 	 * Update the hash state given it's final
 	 * input data
+	 * 
+	 * Regardless of the algorithm's standard, the function
+	 * will takes the lower bits from `data[bytes]`, if
+	 * `extra_bits > 0` and use the for the additional bits;
+	 * the least significant bit will be used as the first
+	 * bit and the most significant bit will be used as the
+	 * last bit
 	 * 
 	 * @param   this        The object containing this function pointer
 	 * @param   data        The new input data, the function may rewrite it's content

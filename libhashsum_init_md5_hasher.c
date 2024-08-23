@@ -109,9 +109,11 @@ finalise_common(struct libhashsum_hasher *this, uint8_t *m, size_t bytes, unsign
 	this->state.md5.count *= 8U;
 	this->state.md5.count += (size_t)extra_bits;
 
+	if (extra_bits)
+		m[bytes] = libhashsum_reverse_byte__(m[bytes]);
 	mask = (uint8_t)(1U << (7U - extra_bits));
 	m[bytes] |= mask;
-	m[bytes] &= (uint8_t)~(mask - 1U); /* keep high bits */
+	m[bytes] &= (uint8_t)~(mask - 1U); /* keep high bits (original value was reversed) */
 	bytes++;
 
 	if (bytes > 56U) {
@@ -159,6 +161,7 @@ finalise_const(struct libhashsum_hasher *this, const void *data, size_t bytes, u
 	m = &m[r];
 	bytes -= r;
 
+	this->state.md5.m[bytes] = 0;
 	memcpy(this->state.md5.m, m, bytes + (size_t)(extra_bits > 0U));
 	return finalise_common(this, this->state.md5.m, bytes, extra_bits);
 }

@@ -33,7 +33,8 @@ OBJ =\
 	libhashsum_init_sha_512_hasher.o\
 	libhashsum_init_sha_512_224_hasher.o\
 	libhashsum_init_sha_512_256_hasher.o\
-	libhashsum_init_sha2_hasher.o
+	libhashsum_init_sha2_hasher.o\
+	libhashsum_reverse_byte__.o
 
 HDR =\
 	libhashsum.h\
