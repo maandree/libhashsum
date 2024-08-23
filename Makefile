@@ -53,7 +53,7 @@ TEST =\
 	sha_256.t\
 	sha_384.t\
 	sha_512.t\
-	sha_512_256.t\
+	sha_512_224.t\
 	sha_512_256.t
 
 LOBJ = $(OBJ:.o=.lo)
