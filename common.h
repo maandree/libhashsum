@@ -1,6 +1,7 @@
 /* See LICENSE file for copyright and license details. */
 #include "libhashsum.h"
 #include <errno.h>
+#include <limits.h>
 #include <string.h>
 
 #ifdef TEST
