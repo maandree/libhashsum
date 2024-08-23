@@ -26,7 +26,14 @@ OBJ =\
 	libhashsum_init_ripemd_256_hasher.o\
 	libhashsum_init_ripemd_320_hasher.o\
 	libhashsum_init_sha0_hasher.o\
-	libhashsum_init_sha1_hasher.o
+	libhashsum_init_sha1_hasher.o\
+	libhashsum_init_sha_224_hasher.o\
+	libhashsum_init_sha_256_hasher.o\
+	libhashsum_init_sha_384_hasher.o\
+	libhashsum_init_sha_512_hasher.o\
+	libhashsum_init_sha_512_224_hasher.o\
+	libhashsum_init_sha_512_256_hasher.o\
+	libhashsum_init_sha2_hasher.o
 
 HDR =\
 	libhashsum.h\
@@ -41,7 +48,13 @@ TEST =\
 	ripemd-256.t\
 	ripemd-320.t\
 	sha0.t\
-	sha1.t
+	sha1.t\
+	sha_224.t\
+	sha_256.t\
+	sha_384.t\
+	sha_512.t\
+	sha_512_256.t\
+	sha_512_256.t
 
 LOBJ = $(OBJ:.o=.lo)
 TOBJ = $(TEST:.t=.o)

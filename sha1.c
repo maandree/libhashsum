@@ -4,6 +4,7 @@
 
 
 static struct testcase testcases[] = {
+	{1, 0, "", "da39a3ee5e6b4b0d3255bfef95601890afd80709"},
 	{1, 0, "\xff", "85e53271e14006f0265921d02d4d736cdc580b0b"},
 	{1, 0, "\xe5\xe0\x99\x24", "d1dffbc8a175dd8eebe0da87b1792b6dc1018e82"},
 	{56UL, 8, "\0", "9438e360f578e12c0e0e8ed28e2c125c1cefee16"},

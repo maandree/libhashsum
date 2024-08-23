@@ -24,6 +24,18 @@ libhashsum_init_hasher(struct libhashsum_hasher *hasher, enum libhashsum_algorit
 		return libhashsum_init_sha0_hasher(hasher);
 	case LIBHASHSUM_SHA1:
 		return libhashsum_init_sha1_hasher(hasher);
+	case LIBHASHSUM_SHA_224:
+		return libhashsum_init_sha_224_hasher(hasher);
+	case LIBHASHSUM_SHA_256:
+		return libhashsum_init_sha_256_hasher(hasher);
+	case LIBHASHSUM_SHA_384:
+		return libhashsum_init_sha_384_hasher(hasher);
+	case LIBHASHSUM_SHA_512:
+		return libhashsum_init_sha_512_hasher(hasher);
+	case LIBHASHSUM_SHA_512_224:
+		return libhashsum_init_sha_512_224_hasher(hasher);
+	case LIBHASHSUM_SHA_512_256:
+		return libhashsum_init_sha_512_256_hasher(hasher);
 	default:
 		errno = EINVAL;
 		return -1;

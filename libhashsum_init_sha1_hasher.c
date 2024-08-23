@@ -60,7 +60,7 @@ libhashsum_init_sha1_hasher(struct libhashsum_hasher *this)
 	this->input_block_size = 64U;
 	this->hash_size = sizeof(this->state.sha1.sum);
 	this->hash_output = NULL;
-	this->supports_non_whole_bytes = 0;
+	this->supports_non_whole_bytes = 1;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
