@@ -134,6 +134,7 @@ int
 libhashsum_init_md2_hasher(struct libhashsum_hasher *this)
 {
 	this->algorithm = LIBHASHSUM_MD2;
+	this->algorithm_string = "MD2";
 	this->input_block_size = 16U;
 	this->hash_size = sizeof(this->state.md2.sum);
 	this->hash_output = NULL;

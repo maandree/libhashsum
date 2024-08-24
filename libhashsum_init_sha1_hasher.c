@@ -58,6 +58,7 @@ int
 libhashsum_init_sha1_hasher(struct libhashsum_hasher *this)
 {
 	this->algorithm = LIBHASHSUM_SHA1;
+	this->algorithm_string = "SHA1";
 	this->input_block_size = 64U;
 	this->hash_size = sizeof(this->state.sha1.sum);
 	this->hash_output = NULL;

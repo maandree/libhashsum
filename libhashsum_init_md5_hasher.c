@@ -192,6 +192,7 @@ int
 libhashsum_init_md5_hasher(struct libhashsum_hasher *this)
 {
 	this->algorithm = LIBHASHSUM_MD5;
+	this->algorithm_string = "MD5";
 	this->input_block_size = 64U;
 	this->hash_size = sizeof(this->state.md5.h.sum);
 	this->hash_output = NULL;

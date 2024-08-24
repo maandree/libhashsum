@@ -177,6 +177,7 @@ int
 libhashsum_init_md4_hasher(struct libhashsum_hasher *this)
 {
 	this->algorithm = LIBHASHSUM_MD4;
+	this->algorithm_string = "MD4";
 	this->input_block_size = 64U;
 	this->hash_size = sizeof(this->state.md4.h.sum);
 	this->hash_output = NULL;

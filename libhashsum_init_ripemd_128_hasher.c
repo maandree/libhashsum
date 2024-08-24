@@ -213,6 +213,7 @@ int
 libhashsum_init_ripemd_128_hasher(struct libhashsum_hasher *this)
 {
 	this->algorithm = LIBHASHSUM_RIPEMD_128;
+	this->algorithm_string = "RIPEMD-128";
 	this->input_block_size = 64U;
 	this->hash_size = sizeof(this->state.ripemd_128.h.sum);
 	this->hash_output = NULL;

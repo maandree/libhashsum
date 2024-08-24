@@ -263,6 +263,17 @@ struct libhashsum_hasher {
 	enum libhashsum_algorithm algorithm;
 
 	/**
+	 * A string describing the used hash
+	 * algorithm and parameters
+	 * 
+	 * This may be pointer to a buffer in
+	 * `.state`
+	 * 
+	 * @since  1.0
+	 */
+	const char *algorithm_string;
+
+	/**
 	 * The number of bytes required for each
 	 * call to `.process_block`
 	 * 
