@@ -1,6 +1,7 @@
 /* See LICENSE file for copyright and license details. */
-#define TEST
-#include "common.h"
+#ifdef SUPPORT_SHA2
+# define TEST
+# include "common.h"
 
 
 static struct testcase testcases[] = {
@@ -10,6 +11,12 @@ static struct testcase testcases[] = {
 	{1, 0, "abcdefghbcdefghicdefghijdefghijkefghijklfghijklmghijklmnhijklmnoijklmnopjklmnopqklmnopqrlmnopqrsmnopqrstnopqrstu",
 	 "3928e184fb8690f840da3988121d31be65cb9d3ef83ee6146feac861e19b563a"}
 };
+
+
+#else
+# define TEST_UNSUPPORTED
+# include "common.h"
+#endif
 
 
 int

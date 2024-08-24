@@ -1,5 +1,6 @@
 /* See LICENSE file for copyright and license details. */
 #include "common.h"
+#ifdef SUPPORT_MD2
 
 
 static const unsigned char S[] = {
@@ -143,3 +144,14 @@ libhashsum_init_md2_hasher(struct libhashsum_hasher *this)
 	memset(&this->state.md2, 0, sizeof(this->state.md2));
 	return 0;
 }
+
+
+#else
+int
+libhashsum_init_md2_hasher(struct libhashsum_hasher *this)
+{
+	(void) this;
+	errno = ENOSYS;
+	return -1;
+}
+#endif

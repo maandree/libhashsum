@@ -1,5 +1,6 @@
 /* See LICENSE file for copyright and license details. */
 #include "common.h"
+#ifdef SUPPORT_RIPEMD_256
 
 
 #define LETO32(X)\
@@ -241,3 +242,14 @@ libhashsum_init_ripemd_256_hasher(struct libhashsum_hasher *this)
 	this->state.ripemd_256.h.h32[7] = UINT32_C(0x01234567);
 	return 0;
 }
+
+
+#else
+int
+libhashsum_init_ripemd_256_hasher(struct libhashsum_hasher *this)
+{
+	(void) this;
+	errno = ENOSYS;
+	return -1;
+}
+#endif

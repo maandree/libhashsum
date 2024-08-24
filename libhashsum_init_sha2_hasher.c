@@ -1,5 +1,6 @@
 /* See LICENSE file for copyright and license details. */
 #include "common.h"
+#ifdef SUPPORT_SHA2
 
 
 LIBHASHSUM_1_NONNULL_
@@ -91,3 +92,16 @@ libhashsum_init_sha2_hasher(struct libhashsum_hasher *this, unsigned algobits, s
 	libsha2_init(&this->state.sha2.s, algo);
 	return 0;
 }
+
+
+#else
+int
+libhashsum_init_sha2_hasher(struct libhashsum_hasher *this, unsigned algobits, size_t hashbits)
+{
+	(void) this;
+	(void) algobits;
+	(void) hashbits;
+	errno = ENOSYS;
+	return -1;
+}
+#endif

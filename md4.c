@@ -1,6 +1,7 @@
 /* See LICENSE file for copyright and license details. */
-#define TEST
-#include "common.h"
+#ifdef SUPPORT_MD4
+# define TEST
+# include "common.h"
 
 
 static struct testcase testcases[] = {
@@ -16,6 +17,12 @@ static struct testcase testcases[] = {
 	{1, 0, "1234567890123456789012345678901234567890123456789012345678901234", "c30a2de7d6eb547b4ceb82d65e28c029"},
 	{1000000UL, 0, "a", NULL}
 };
+
+
+#else
+# define TEST_UNSUPPORTED
+# include "common.h"
+#endif
 
 
 int

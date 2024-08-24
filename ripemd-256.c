@@ -1,6 +1,7 @@
 /* See LICENSE file for copyright and license details. */
-#define TEST
-#include "common.h"
+#ifdef SUPPORT_RIPEMD_256
+# define TEST
+# include "common.h"
 
 
 static struct testcase testcases[] = {
@@ -23,6 +24,12 @@ static struct testcase testcases[] = {
 	{1000000UL, 0, "a",
 	 "ac953744e10e31514c150d4d8d7b677342e33399788296e43ae4850ce4f97978"}
 };
+
+
+#else
+# define TEST_UNSUPPORTED
+# include "common.h"
+#endif
 
 
 int
