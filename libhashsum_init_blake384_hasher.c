@@ -96,7 +96,7 @@ libhashsum_init_blake384_hasher(struct libhashsum_hasher *this, const void *salt
 {
 	libblake_init();
 	this->algorithm = LIBHASHSUM_BLAKE384;
-	this->algorithm_string = mkalgostr(this->state.blake224.algostr, "BLAKE384", salt);
+	this->algorithm_string = mkalgostr(this->state.blake384.algostr, "BLAKE384", salt);
 	this->input_block_size = 128U;
 	this->hash_size = LIBHASHSUM_BLAKE384_HASH_SIZE;
 	this->hash_output = NULL;
