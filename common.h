@@ -6,6 +6,7 @@
 # pragma clang diagnostic ignored "-Wcovered-switch-default"
 #endif
 #include "libhashsum.h"
+#include <ctype.h>
 #include <errno.h>
 #include <limits.h>
 #include <string.h>

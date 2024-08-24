@@ -63,6 +63,7 @@ LDFLAGS_FULL =\
 
 OBJ =\
 	libhashsum_init_hasher.o\
+	libhashsum_init_hasher_from_string.o\
 	libhashsum_init_md2_hasher.o\
 	libhashsum_init_md4_hasher.o\
 	libhashsum_init_md5_hasher.o\
