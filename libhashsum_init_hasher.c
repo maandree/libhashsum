@@ -65,13 +65,13 @@ libhashsum_init_hasher(struct libhashsum_hasher *this, enum libhashsum_algorithm
 	case LIBHASHSUM_RAWSHAKE512:
 		return libhashsum_init_rawshake512_hasher(this, 0);
 	case LIBHASHSUM_BLAKE224:
-		return libhashsum_init_blake224_hasher(this);
+		return libhashsum_init_blake224_hasher(this, NULL);
 	case LIBHASHSUM_BLAKE256:
-		return libhashsum_init_blake256_hasher(this);
+		return libhashsum_init_blake256_hasher(this, NULL);
 	case LIBHASHSUM_BLAKE384:
-		return libhashsum_init_blake384_hasher(this);
+		return libhashsum_init_blake384_hasher(this, NULL);
 	case LIBHASHSUM_BLAKE512:
-		return libhashsum_init_blake512_hasher(this);
+		return libhashsum_init_blake512_hasher(this, NULL);
 	default:
 	case LIBHASHSUM_KECCAK:
 		errno = EINVAL;
