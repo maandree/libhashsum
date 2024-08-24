@@ -200,6 +200,7 @@ libhashsum_init_md5_hasher(struct libhashsum_hasher *this)
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
+	this->destroy = NULL;
 	memset(&this->state.md5, 0, sizeof(this->state.md5));
 	this->state.md5.h.h32[0] = UINT32_C(0x67452301);
 	this->state.md5.h.h32[1] = UINT32_C(0xefcdab89);

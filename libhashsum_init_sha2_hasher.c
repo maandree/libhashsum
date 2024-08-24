@@ -95,6 +95,7 @@ libhashsum_init_sha2_hasher(struct libhashsum_hasher *this, unsigned algobits, s
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
+	this->destroy = NULL;
 	libsha2_init(&this->state.sha2.s, algo);
 	return 0;
 }

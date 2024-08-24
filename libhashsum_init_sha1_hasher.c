@@ -66,6 +66,7 @@ libhashsum_init_sha1_hasher(struct libhashsum_hasher *this)
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
+	this->destroy = NULL;
 	libsha1_init(&this->state.sha1.s, LIBSHA1_1);
 	return 0;
 }

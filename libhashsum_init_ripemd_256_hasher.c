@@ -232,6 +232,7 @@ libhashsum_init_ripemd_256_hasher(struct libhashsum_hasher *this)
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
+	this->destroy = NULL;
 	memset(&this->state.ripemd_256, 0, sizeof(this->state.ripemd_256));
 	this->state.ripemd_256.h.h32[0] = UINT32_C(0x67452301);
 	this->state.ripemd_256.h.h32[1] = UINT32_C(0xefcdab89);

@@ -36,7 +36,36 @@ libhashsum_init_hasher(struct libhashsum_hasher *this, enum libhashsum_algorithm
 		return libhashsum_init_sha_512_224_hasher(this);
 	case LIBHASHSUM_SHA_512_256:
 		return libhashsum_init_sha_512_256_hasher(this);
+	case LIBHASHSUM_KECCAK_224:
+		return libhashsum_init_keccak_224_hasher(this);
+	case LIBHASHSUM_KECCAK_256:
+		return libhashsum_init_keccak_256_hasher(this);
+	case LIBHASHSUM_KECCAK_384:
+		return libhashsum_init_keccak_384_hasher(this);
+	case LIBHASHSUM_KECCAK_512:
+		return libhashsum_init_keccak_512_hasher(this);
+	case LIBHASHSUM_SHA3_224:
+		return libhashsum_init_sha3_224_hasher(this);
+	case LIBHASHSUM_SHA3_256:
+		return libhashsum_init_sha3_256_hasher(this);
+	case LIBHASHSUM_SHA3_384:
+		return libhashsum_init_sha3_384_hasher(this);
+	case LIBHASHSUM_SHA3_512:
+		return libhashsum_init_sha3_512_hasher(this);
+	case LIBHASHSUM_SHAKE128:
+		return libhashsum_init_shake128_hasher(this, 0);
+	case LIBHASHSUM_SHAKE256:
+		return libhashsum_init_shake256_hasher(this, 0);
+	case LIBHASHSUM_SHAKE512:
+		return libhashsum_init_shake512_hasher(this, 0);
+	case LIBHASHSUM_RAWSHAKE128:
+		return libhashsum_init_rawshake128_hasher(this, 0);
+	case LIBHASHSUM_RAWSHAKE256:
+		return libhashsum_init_rawshake256_hasher(this, 0);
+	case LIBHASHSUM_RAWSHAKE512:
+		return libhashsum_init_rawshake512_hasher(this, 0);
 	default:
+	case LIBHASHSUM_KECCAK:
 		errno = EINVAL;
 		return -1;
 	}

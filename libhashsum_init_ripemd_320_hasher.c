@@ -238,6 +238,7 @@ libhashsum_init_ripemd_320_hasher(struct libhashsum_hasher *this)
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
+	this->destroy = NULL;
 	memset(&this->state.ripemd_320, 0, sizeof(this->state.ripemd_320));
 	this->state.ripemd_320.h.h32[0] = UINT32_C(0x67452301);
 	this->state.ripemd_320.h.h32[1] = UINT32_C(0xefcdab89);
