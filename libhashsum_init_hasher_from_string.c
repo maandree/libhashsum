@@ -180,6 +180,14 @@ libhashsum_init_hasher_from_string(struct libhashsum_hasher *this, const char *a
 		return with_n(&libhashsum_init_rawshake512_hasher, this, algorithm);
 	if (equiv(algorithm, "Keccak["))
 		return with_rcn(&libhashsum_init_keccak_hasher, this, algorithm);
+	if (equiv(algorithm, "BLAKE-224"))
+		return libhashsum_init_blake224_hasher(this);
+	if (equiv(algorithm, "BLAKE-256"))
+		return libhashsum_init_blake256_hasher(this);
+	if (equiv(algorithm, "BLAKE-384"))
+		return libhashsum_init_blake384_hasher(this);
+	if (equiv(algorithm, "BLAKE-512"))
+		return libhashsum_init_blake512_hasher(this);
 
 	errno = EINVAL;
 	return -1;

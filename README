@@ -23,6 +23,9 @@ DESCRIPTION
 		SHAKE128, SHAKE256, SHAKE512, RawSHAKE128,
 		RawSHAKE256, RawSHAKE512
 
+	Via libblake>=1.1
+		BLAKE224, BLAKE256, BLAKE384, BLAKE512
+
 	libhashsum makes it easy to select at compile-time which
 	functions to compile support for.
 

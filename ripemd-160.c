@@ -13,7 +13,13 @@ static struct testcase testcases[] = {
 	{1, 0, "abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq", "12a053384a9c0c88e405a06c27dcf49ada62eb2b"},
 	{1, 0, "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789", "b0e20b6e3116640286ed3a87a5713079b21f5189"},
 	{8, 0, "1234567890", "9b752e45573d4b39f4dbd3323cab82bf63326bfb"},
-	{1000000UL, 0, "a", "52783243c1697bdbe16d37f97f68f08325dc1528"}
+	{1000000UL, 0, "a", "52783243c1697bdbe16d37f97f68f08325dc1528"},
+	{0, 1, "\xff", "4cd9629a69fdd5fa1520047fa19b4b10480041c2"},
+	{0, 1, "\x7f", "4cd9629a69fdd5fa1520047fa19b4b10480041c2"},
+	{0, 1, "\x01", "4cd9629a69fdd5fa1520047fa19b4b10480041c2"},
+	{0, 1, "\xfe", "63d03656713e6e8ea7b6be680328f9501f59f35e"},
+	{0, 1, "\x7e", "63d03656713e6e8ea7b6be680328f9501f59f35e"},
+	{0, 1, "\x00", "63d03656713e6e8ea7b6be680328f9501f59f35e"}
 };
 
 
