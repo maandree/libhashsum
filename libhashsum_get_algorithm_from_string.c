@@ -25,7 +25,7 @@ equiv(const char *a, const char *b)
 
 
 int
-libhashsum_get_algorithm_string(enum libhashsum_algorithm *algorithm_out, const char *algorithm)
+libhashsum_get_algorithm_from_string(enum libhashsum_algorithm *algorithm_out, const char *algorithm)
 {
 	if (equiv(algorithm, "MD2"))
 		*algorithm_out = LIBHASHSUM_MD2;

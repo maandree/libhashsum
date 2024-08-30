@@ -4,14 +4,14 @@
 
 
 int
-libhashsum_init_blake_hasher(struct libhashsum_hasher *this, size_t hashbits, const void *salt, size_t salybytes)
+libhashsum_init_blake_hasher(struct libhashsum_hasher *this, size_t hashbits, const void *salt, size_t saltbytes)
 {
 	if (salt) {
 		if (hashbits == 224U || hashbits == 256U) {
-			if (salybytes != 16U)
+			if (saltbytes != 16U)
 				goto einval;
 		} else if (hashbits == 384U || hashbits == 512U) {
-			if (salybytes != 32U)
+			if (saltbytes != 32U)
 				goto einval;
 		}
 	}
@@ -33,7 +33,7 @@ einval:
 
 #else
 int
-libhashsum_init_blake_hasher(struct libhashsum_hasher *this, size_t hashbits, const void *salt, size_t salybytes)
+libhashsum_init_blake_hasher(struct libhashsum_hasher *this, size_t hashbits, const void *salt, size_t saltbytes)
 {
 	(void) this;
 	(void) hashbits;

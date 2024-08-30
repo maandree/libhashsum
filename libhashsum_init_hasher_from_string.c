@@ -158,7 +158,7 @@ int
 libhashsum_init_hasher_from_string(struct libhashsum_hasher *this, const char *algorithm)
 {
 	enum libhashsum_algorithm algo;
-	if (!libhashsum_get_algorithm_string(&algo, algorithm)) {
+	if (!libhashsum_get_algorithm_from_string(&algo, algorithm)) {
 		errno = EINVAL;
 		return -1;
 	}
