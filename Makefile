@@ -109,7 +109,8 @@ TEST =\
 	blake224.t\
 	blake256.t\
 	blake384.t\
-	blake512.t
+	blake512.t\
+	misc-tests.t
 
 LOBJ = $(OBJ:.o=.lo)
 TOBJ = $(TEST:.t=.o)

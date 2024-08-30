@@ -229,7 +229,6 @@ run_tests(const char *name, enum libhashsum_algorithm algorithm, size_t hash_siz
 
 
 #ifdef TEST_UNSUPPORTED
-# include <stdio.h>
 
 # define TEST_MAIN(NAME, ID)\
 	struct libhashsum_hasher hasher;\

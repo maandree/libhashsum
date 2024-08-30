@@ -315,7 +315,13 @@ The function
 validate the parameters for the hash function
 that may be places inside square brackets at
 the end of
-.IR algorithm .
+.IR algorithm ,
+now will it check anything in
+.I algorithm
+after the opening bracket,
+however it will not recognise the hash function
+if brackets are used but the hash function does
+not have any parameters.
 .PP
 .I algorithm_out
 and

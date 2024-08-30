@@ -20,7 +20,9 @@ equiv(const char *a, const char *b)
 	}
 	if (!strncasecmp(a, "sum", 3))
 		a = &a[3];
-	return !*a && (!*b || *b == '[');
+	if (*b == '[')
+		return *a == '[' || !*a;
+	return !*a && !*b;
 }
 
 
