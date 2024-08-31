@@ -38,9 +38,11 @@ finalise_const(struct libhashsum_hasher *this, const void *data, size_t bytes, u
 	m = &m[r];
 	bytes -= r;
 
-	libsha2_digest(&this->state.sha2.s, data, (bytes << 3) | extra_bits, this->state.sha2.sum);
+	if (!this->hash_output)
+		this->hash_output = this->state.sha2.sum;
+
+	libsha2_digest(&this->state.sha2.s, data, (bytes << 3) | extra_bits, this->hash_output);
 	memset(&this->state.sha2.s, 0, sizeof(this->state.sha2.s));
-	this->hash_output = this->state.sha2.sum;
 	return 0;
 }
 
@@ -95,6 +97,7 @@ libhashsum_init_sha2_hasher(struct libhashsum_hasher *this, unsigned algobits, s
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
+	this->stretch = NULL;
 	this->destroy = NULL;
 	libsha2_init(&this->state.sha2.s, algo);
 	return 0;
