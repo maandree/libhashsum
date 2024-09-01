@@ -68,7 +68,9 @@ OBJ_PUBLIC =\
 	libhashsum_init_blake384_hasher.o\
 	libhashsum_init_blake512_hasher.o\
 	libhashsum_init_blakeb_hasher.o\
-	libhashsum_init_blake_hasher.o
+	libhashsum_init_blake_hasher.o\
+	libhashsum_init_blake2s_hasher.o\
+	libhashsum_init_blake2b_hasher.o
 
 OBJ_HIDDEN =\
 	libhashsum_reverse_byte__.o\

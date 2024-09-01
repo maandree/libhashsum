@@ -301,6 +301,23 @@ is
 .RB \(dq BLAKE-512 \(dq
 or
 .RB \(dq B512 \(dq.
+.TP
+.B LIBHASHSUM_BLAKE2S
+BLAKE2s (BLAKE2)
+
+.I algorithm
+is
+.RB \(dq BLAKE2s \(dq
+or
+.RB \(dq B2s \(dq.
+.TP
+BLAKE2b (BLAKE2)
+
+.I algorithm
+is
+.RB \(dq BLAKE2b \(dq
+or
+.RB \(dq B2b \(dq.
 .PP
 The function is case-insensitive, and tolerates
 skipping dashes
@@ -309,6 +326,7 @@ that are not immediately after a digit. Additionally,
 it will ignore the substring
 .RB \(dq sum \(dq
 if it is added to the end of the function name.
+
 .PP
 The function
 .I does not

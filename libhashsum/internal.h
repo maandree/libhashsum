@@ -155,9 +155,23 @@ union libhashsum_state {
 		uint8_t buf[256];
 		char algostr[81];
 	} blake512; /* size = 449 */
+
+	struct {
+		struct libblake_blake2s_state s;
+		char algostr[130];
+		unsigned char buf[64];
+		unsigned char keybytes;
+	} blake2s; /* size = 243 */
+
+	struct {
+		struct libblake_blake2b_state s;
+		char algostr[226];
+		unsigned char buf[128];
+		unsigned char keybytes;
+	} blake2b; /* size = 451 */
 #endif
 
-	/* libblake: 48(2s), 96(2b), 144(2Xs), 276(2Xb) */
+	/* libblake: 144(2Xs), 276(2Xb) */
 
 	char max_size[1648];
 #define libhashsum_init_hasher libhashsum_init_hasher__1648

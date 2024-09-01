@@ -97,6 +97,10 @@ libhashsum_get_algorithm_from_string(enum libhashsum_algorithm *algorithm_out, c
 		*algorithm_out = LIBHASHSUM_BLAKE384;
 	else if (equiv(algorithm, "BLAKE-512[]") || equiv(algorithm, "B512[]"))
 		*algorithm_out = LIBHASHSUM_BLAKE512;
+	else if (equiv(algorithm, "BLAKE-2s[]") || equiv(algorithm, "B2s[]"))
+		*algorithm_out = LIBHASHSUM_BLAKE2S;
+	else if (equiv(algorithm, "BLAKE-2b[]") || equiv(algorithm, "B2b[]"))
+		*algorithm_out = LIBHASHSUM_BLAKE2B;
 	else
 		return 0;
 	return 1;

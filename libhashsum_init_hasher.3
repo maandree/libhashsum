@@ -39,7 +39,7 @@ Link with
 (unless support for Keccak, SHA-3, SHAKE, and RawSHAKE was excluded)
 .br
 .I -lblake
-(unless support for BLAKE was excluded).
+(unless support for BLAKE and BLAKE2 was excluded).
 
 .SH DESCRIPTION
 The
@@ -231,6 +231,16 @@ for more information.
 .B LIBHASHSUM_BLAKE512
 Selects BLAKE512 (BLAKE, BLAKEb). See
 .BR libhashsum_init_blake512_hasher (3)
+for more information.
+.TP
+.B LIBHASHSUM_BLAKE2S
+Selects BLAKE2s (BLAKE2). See
+.BR libhashsum_init_blake2s_hasher (3)
+for more information.
+.TP
+.B LIBHASHSUM_BLAKE2B
+Selects BLAKE2b (BLAKE). See
+.BR libhashsum_init_blake2b_hasher (3)
 for more information.
 .PP
 .I hasher->algorithm

@@ -20,7 +20,7 @@ Link with
 (unless support for Keccak, SHA-3, SHAKE, and RawSHAKE was excluded)
 .br
 .I -lblake
-(unless support for BLAKE was excluded).
+(unless support for BLAKE and BLAKE2 was excluded).
 
 .SH DESCRIPTION
 The
@@ -46,6 +46,9 @@ RawSHAKE128, RawSHAKE256, RawSHAKE512
 .TP
 Via libblake>=1.1
 BLAKE224, BLAKE256, BLAKE384, BLAKE512
+.TP
+Via libblake>=3.0
+BLAKE2s, BLAKE2b
 .PP
 For each hash function,
 .B libhashsum

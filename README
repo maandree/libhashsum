@@ -26,6 +26,9 @@ DESCRIPTION
 	Via libblake>=1.1
 		BLAKE224, BLAKE256, BLAKE384, BLAKE512
 
+	Via libblake>=3.0
+		BLAKE2s, BLAKE2b
+
 	libhashsum makes it easy to select at compile-time which
 	functions to compile support for.
 
