@@ -102,6 +102,7 @@ TEST =\
 	keccak_256.t\
 	keccak_384.t\
 	keccak_512.t\
+	keccak.t\
 	sha3_224.t\
 	sha3_256.t\
 	sha3_384.t\
