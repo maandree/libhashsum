@@ -17,10 +17,10 @@ include mk/keccak=$(SUPPORT_KECCAK).mk
 include mk/sha3=$(SUPPORT_SHA3).mk
 include mk/shake=$(SUPPORT_SHAKE).mk
 include mk/rawshake=$(SUPPORT_RAWSHAKE).mk
-include mk/blake224=$(SUPPORT_SHA3).mk
-include mk/blake256=$(SUPPORT_SHA3).mk
-include mk/blake384=$(SUPPORT_SHA3).mk
-include mk/blake512=$(SUPPORT_SHA3).mk
+include mk/blake224=$(SUPPORT_BLAKE224).mk
+include mk/blake256=$(SUPPORT_BLAKE256).mk
+include mk/blake384=$(SUPPORT_BLAKE384).mk
+include mk/blake512=$(SUPPORT_BLAKE512).mk
 
 
 CPPFLAGS_FULL =\
