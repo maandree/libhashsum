@@ -106,6 +106,12 @@ TEST =\
 	sha3_256.t\
 	sha3_384.t\
 	sha3_512.t\
+	shake128.t\
+	shake256.t\
+	shake512.t\
+	rawshake128.t\
+	rawshake256.t\
+	rawshake512.t\
 	blake224.t\
 	blake256.t\
 	blake384.t\
