@@ -119,6 +119,8 @@ TEST =\
 	t/blake256.t\
 	t/blake384.t\
 	t/blake512.t\
+	t/blake2s.t\
+	t/blake2b.t\
 	t/misc-tests.t
 
 LOBJ = $(OBJ:.o=.lo)
