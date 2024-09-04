@@ -29,7 +29,7 @@ static struct testcase testcases[] = {
 static int
 main_test(void)
 {
-	TEST_MAIN("SHAKE512", SHAKE512);
+	TEST_MAIN("SHAKE512", SHAKE512, 1);
 }
 
 

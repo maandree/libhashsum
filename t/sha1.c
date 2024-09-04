@@ -46,5 +46,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("SHA1", SHA1);
+	TEST_MAIN("SHA1", SHA1, 1);
 }

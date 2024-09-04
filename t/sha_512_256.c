@@ -22,5 +22,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("SHA-512/256", SHA_512_256);
+	TEST_MAIN("SHA-512/256", SHA_512_256, 1);
 }

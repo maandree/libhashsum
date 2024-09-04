@@ -25,7 +25,7 @@ static struct testcase testcases[] = {
 static int
 main_test(void)
 {
-	TEST_MAIN("RawSHAKE256", RAWSHAKE256);
+	TEST_MAIN("RawSHAKE256", RAWSHAKE256, 1);
 }
 
 

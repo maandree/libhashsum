@@ -96,6 +96,7 @@ main(void)
 
 	ASSERT(!libhashsum_init_keccak_hasher(&h1, 0, 0, 224, 1));
 	ASSERT(!libhashsum_init_keccak_224_hasher(&h2));
+	ASSERT(h1.supports_non_whole_bytes == 1U);
 	ASSERT(!h1.finalise_const(&h1, NULL, 0, 0));
 	ASSERT(!h2.finalise_const(&h2, NULL, 0, 0));
 	ASSERT(h1.hash_size == h2.hash_size);

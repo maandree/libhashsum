@@ -29,5 +29,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("MD2", MD2);
+	TEST_MAIN("MD2", MD2, 0);
 }

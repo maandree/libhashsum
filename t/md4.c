@@ -34,5 +34,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("MD4", MD4);
+	TEST_MAIN("MD4", MD4, 1);
 }

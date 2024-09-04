@@ -125,5 +125,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("MD5", MD5);
+	TEST_MAIN("MD5", MD5, 1);
 }

@@ -33,7 +33,7 @@ static struct testcase testcases[] = {
 static int
 main_test(void)
 {
-	TEST_MAIN("SHAKE256", SHAKE256);
+	TEST_MAIN("SHAKE256", SHAKE256, 1);
 }
 
 

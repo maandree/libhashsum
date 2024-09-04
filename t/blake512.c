@@ -191,7 +191,7 @@ static struct testcase testcases[] = {
 static int
 kat_test(void)
 {
-	TEST_MAIN("BLAKE512", BLAKE512);
+	TEST_MAIN("BLAKE512", BLAKE512, 1);
 }
 
 

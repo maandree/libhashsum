@@ -32,5 +32,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("RIPEMD-160", RIPEMD_160);
+	TEST_MAIN("RIPEMD-160", RIPEMD_160, 1);
 }

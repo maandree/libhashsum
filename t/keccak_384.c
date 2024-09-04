@@ -24,5 +24,5 @@ static struct testcase testcases[] = {
 int
 main(void)
 {
-	TEST_MAIN("Keccak-384", KECCAK_384);
+	TEST_MAIN("Keccak-384", KECCAK_384, 1);
 }

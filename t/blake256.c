@@ -72,7 +72,7 @@ static struct testcase testcases[] = {
 static int
 kat_test(void)
 {
-	TEST_MAIN("BLAKE256", BLAKE256);
+	TEST_MAIN("BLAKE256", BLAKE256, 1);
 }
 
 
