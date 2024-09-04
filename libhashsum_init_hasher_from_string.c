@@ -256,7 +256,10 @@ next:
 	if (*p++ != ']' || *p)
 		goto einval;
 
-	r = initfunc(this, n, salti ? salt : NULL, pepperi ? pepper : NULL, key, keyi);
+	if (keyi > SIZE_MAX / 8U)
+		goto einval;
+
+	r = initfunc(this, n, salti ? salt : NULL, pepperi ? pepper : NULL, key, keyi * 8U);
 	free(key);
 	return r;
 
