@@ -63,7 +63,12 @@ will point to a buffer in
 will be set to the block size SHAKE256 uses, in bytes.
 .PP
 .I hasher->hash_size
-will be set to the size of SHAKE256 hashes, in bytes
+will be set to the hash size, in bytes, which is
+.I (hashbits+7)/8
+unless
+.IR hashbits==0 ,
+and 256 if
+.I hashbits==0
 .RI ( LIBHASHSUM_SHAKE256_HASH_SIZE
 if
 .I hashbits
