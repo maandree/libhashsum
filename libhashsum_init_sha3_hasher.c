@@ -7,6 +7,7 @@ int
 libhashsum_init_sha3_hasher(struct libhashsum_hasher *this, size_t hashbits)
 {
 	struct libkeccak_spec spec;
+	int r;
 
 	if (hashbits == 224U) {
 		this->algorithm = LIBHASHSUM_SHA3_224;
@@ -26,7 +27,9 @@ libhashsum_init_sha3_hasher(struct libhashsum_hasher *this, size_t hashbits)
 	}
 
 	libkeccak_spec_sha3(&spec, (long int)hashbits);
-	return libhashsum_init_keccak__(this, hashbits, &spec, 1U, LIBKECCAK_SHA3_SUFFIX);
+	r = libhashsum_init_keccak__(this, hashbits, &spec, 1U, LIBKECCAK_SHA3_SUFFIX);
+	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
+	return r;
 }
 
 
