@@ -430,7 +430,7 @@ struct libhashsum_hasher {
 	 * 
 	 * @since  1.0
 	 */
-	unsigned char standard_partial_byte_input_encoding; /* TODO man, test */
+	unsigned char standard_partial_byte_input_encoding; /* TODO test */
 
 	/**
 	 * libhashsum always uses the least significant bits of
@@ -463,7 +463,7 @@ struct libhashsum_hasher {
 	 * 
 	 * @since  1.0
 	 */
-	unsigned char standard_partial_byte_output_encoding; /* TODO man, test */
+	unsigned char standard_partial_byte_output_encoding; /* TODO test */
 
 	/**
 	 * Update the hash state given additional
