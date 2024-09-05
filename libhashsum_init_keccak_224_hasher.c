@@ -5,5 +5,7 @@
 int
 libhashsum_init_keccak_224_hasher(struct libhashsum_hasher *this)
 {
-	return libhashsum_init_keccak_hasher(this, KECCAKN(224));
+	int r = libhashsum_init_keccak_hasher(this, KECCAKN(224));
+	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
+	return r;
 }
