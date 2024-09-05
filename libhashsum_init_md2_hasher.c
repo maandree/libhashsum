@@ -139,6 +139,8 @@ libhashsum_init_md2_hasher(struct libhashsum_hasher *this)
 	this->hash_size = sizeof(this->state.md2.sum);
 	this->hash_output = NULL;
 	this->supports_non_whole_bytes = 0;
+	this->standard_partial_byte_input_encoding = LIBHASHSUM_UNSUPPORTED;
+	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;

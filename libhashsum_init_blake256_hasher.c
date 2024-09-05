@@ -105,6 +105,8 @@ libhashsum_init_blake256_hasher(struct libhashsum_hasher *this, const void *salt
 	this->hash_size = LIBHASHSUM_BLAKE256_HASH_SIZE;
 	this->hash_output = NULL;
 	this->supports_non_whole_bytes = 1;
+	this->standard_partial_byte_input_encoding = LIBHASHSUM_MOST_SIGNIFICANT;
+	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;

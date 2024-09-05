@@ -184,6 +184,8 @@ libhashsum_init_md4_hasher(struct libhashsum_hasher *this)
 	this->hash_size = sizeof(this->state.md4.h.sum);
 	this->hash_output = NULL;
 	this->supports_non_whole_bytes = 1;
+	this->standard_partial_byte_input_encoding = LIBHASHSUM_MOST_SIGNIFICANT;
+	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;

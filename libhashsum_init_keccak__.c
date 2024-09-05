@@ -149,6 +149,8 @@ libhashsum_init_keccak__(struct libhashsum_hasher *this, size_t hashbits, void *
 	this->hash_size += (size_t)!!(hashbits & 7U);
 	this->hash_output = NULL;
 	this->supports_non_whole_bytes = 1;
+	this->standard_partial_byte_input_encoding = LIBHASHSUM_LEAST_SIGNIFICANT;
+	this->standard_partial_byte_output_encoding = LIBHASHSUM_LEAST_SIGNIFICANT;
 	this->state.keccak.squeezes = squeezes;
 	this->state.keccak.suffix = suffix;
 
