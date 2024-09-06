@@ -15,6 +15,7 @@ libhashsum_init_keccak_224_hasher - initialise state for Keccak-224 hashing
 	unsigned char \fIsupports_non_whole_bytes\fP;
 	unsigned char \fIstandard_partial_byte_input_encoding\fP;
 	unsigned char \fIstandard_partial_byte_output_encoding\fP;
+	unsigned char \fIhash_excess_bits\fP;
 	size_t (*\fIprocess\fP)(struct libhashsum_hasher *\fPthis\fP, const void *\fPdata\fP, size_t \fPbytes\fP);
 	int (*\fIfinalise_const\fP)(struct libhashsum_hasher *\fPthis\fP, const void *\fPdata\fP, size_t \fPbytes\fP, unsigned \fPextra_bits\fP);
 	int (*\fIfinalise\fP)(struct libhashsum_hasher *\fPthis\fP, void *\fPdata\fP, size_t \fPbytes\fP, unsigned \fPextra_bits\fP, size_t \fPsize\fP);
@@ -55,6 +56,10 @@ will be set to the block size Keccak-224 uses, in bytes.
 .I hasher->hash_size
 will be set to the size of Keccak-224 hashes, in bytes
 .RI ( LIBHASHSUM_KECCAK_224_HASH_SIZE ).
+.PP
+.I hasher->hash_excess_bits
+will be set to 0 to indicate that the hash size
+is a whole number of bytes.
 .PP
 .I hasher->hash_output
 will be set to

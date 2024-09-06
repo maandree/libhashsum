@@ -340,7 +340,7 @@ enum {
 /**
  * Message hash functions and state
  * 
- * @since  1.0
+ * @since  1.0, 1.1
  */
 struct libhashsum_hasher {
 	/**
@@ -464,6 +464,21 @@ struct libhashsum_hasher {
 	 * @since  1.0
 	 */
 	unsigned char standard_partial_byte_output_encoding; /* TODO test */
+
+	/**
+	 * The size of the hash is rounded up to whole octet in
+	 * `.hash_size`, in the case that the hash size is not
+	 * a while number of octets, the returned hash will be
+	 * padded, on the most significant part of the last byte,
+	 * with cleared bits. This fields specifies the number
+	 * of pad bits, which is always 0 if for hash functions
+	 * that only support whole octet hash sizes (most of them;
+	 * when `.standard_partial_byte_output_encoding` is set
+	 * to `LIBHASHSUM_UNSUPPORTED`)
+	 * 
+	 * @since  1.1
+	 */
+	unsigned char hash_excess_bits; /* TODO test */
 
 	/**
 	 * Update the hash state given additional

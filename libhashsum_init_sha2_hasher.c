@@ -96,6 +96,7 @@ libhashsum_init_sha2_hasher(struct libhashsum_hasher *this, unsigned algobits, s
 	this->supports_non_whole_bytes = 1;
 	this->standard_partial_byte_input_encoding = LIBHASHSUM_LEAST_SIGNIFICANT;
 	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
+	this->hash_excess_bits = 0;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
