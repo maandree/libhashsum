@@ -108,6 +108,7 @@ libhashsum_init_blake224_hasher(struct libhashsum_hasher *this, const void *salt
 	this->standard_partial_byte_input_encoding = LIBHASHSUM_MOST_SIGNIFICANT;
 	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
 	this->hash_excess_bits = 0;
+	this->relative_performance = 13377838180743567ULL;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;

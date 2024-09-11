@@ -481,6 +481,18 @@ struct libhashsum_hasher {
 	unsigned char hash_excess_bits; /* TODO test */
 
 	/**
+	 * Estimate, approximate performance relative to
+	 * some unspecified reference point
+	 * 
+	 * Higher is faster
+	 * 
+	 * If the value is zero, no estimate is available
+	 * 
+	 * @since  1.1
+	 */
+	uint64_t relative_performance; /* TODO man */
+
+	/**
 	 * Update the hash state given additional
 	 * input data
 	 * 

@@ -170,6 +170,7 @@ libhashsum_init_blake2b_hasher(struct libhashsum_hasher *this, size_t hashbits, 
 	this->standard_partial_byte_input_encoding = LIBHASHSUM_UNSUPPORTED;
 	this->standard_partial_byte_output_encoding = LIBHASHSUM_UNSUPPORTED;
 	this->hash_excess_bits = 0;
+	this->relative_performance = 24633935505133251ULL;
 	this->process = &process;
 	this->finalise_const = &finalise_const;
 	this->finalise = &finalise;
