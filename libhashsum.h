@@ -700,7 +700,7 @@ int libhashsum_init_hasher_from_string(struct libhashsum_hasher *this, const cha
  * @since  1.1
  */
 LIBHASHSUM_NONNULL_ LIBHASHSUM_PURE_
-uint64_t libhashsum_get_relative_performance(struct libhashsum_hasher *this); /* TODO man, test */
+uint64_t libhashsum_get_relative_performance(struct libhashsum_hasher *this); /* TODO test */
 
 /**
  * Create an initialised state for MD2
