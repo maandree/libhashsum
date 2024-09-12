@@ -50,6 +50,7 @@ OBJ_PUBLIC =\
 	libhashsum_init_keccak_384_hasher.o\
 	libhashsum_init_keccak_512_hasher.o\
 	libhashsum_init_keccak_hasher.o\
+	libhashsum_init_keccak_hasher2.o\
 	libhashsum_init_sha3_224_hasher.o\
 	libhashsum_init_sha3_256_hasher.o\
 	libhashsum_init_sha3_384_hasher.o\

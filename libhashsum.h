@@ -617,6 +617,61 @@ struct libhashsum_hasher {
 };
 
 
+/**
+ * Keccak hash function parameters
+ * for `libhashsum_init_keccak_hasher2`
+ * 
+ * @since  1.1
+ */
+struct libhashsum_keccak_params {
+	/**
+	 * The bitrate, 0 for automatic
+	 * 
+	 * This must be a multiple of 8
+	 */
+	size_t ratebits;
+
+	/**
+	 * The sponge capacity in bits, 0 for automatic
+	 * 
+	 * This must be a multiple of 8
+	 */
+	size_t capbits;
+
+	/**
+	 * The hash size in bits, 0 for automatic
+	 */
+	size_t hashbits;
+
+	/**
+	 * The state size in bits, 0 for automatic
+	 * 
+	 * This must be 0 or `25 * .wordbits`, it must
+	 * also be 0 or `.ratebits + .capbits`, however
+	 * if `.ratebits` or `.capbits` is 0, this value
+	 * must be less than non-zero value (if both
+	 * are 0, only the "0 or `25 * .wordbits`"
+	 * restriction apply)
+	 */
+	size_t statebits;
+
+	/**
+	 * The word size in bits, 0 for automatic
+	 * 
+	 * This must be a multiple of 8 and a power of 2,
+	 * currently supported value are (apart from 0):
+	 '* 8, 16, 32, and 64
+	 */
+	size_t wordbits;
+
+	/**
+	 * The number of squeezes to performed,
+	 * 0 for automatic (which is 1)
+	 */
+	size_t squeezes;
+};
+
+
 #if defined(__GNUC__)
 # pragma GCC diagnostic pop
 #endif
@@ -1016,6 +1071,23 @@ int libhashsum_init_keccak_512_hasher(struct libhashsum_hasher *this);
 LIBHASHSUM_1_NONNULL_
 int libhashsum_init_keccak_hasher(struct libhashsum_hasher *this, size_t ratebits,
                                   size_t capbits, size_t hashbits, size_t squeezes);
+
+/**
+ * Create an initialised state for Keccak
+ * hashing and return hash functions and details
+ * 
+ * @param   this   The output parameter for the functions, details, and state
+ * @param   param  Hash function parameters
+ * @return         0 on success, -1 on failure
+ * 
+ * @throws  EINVAL  `*params` is invalid
+ * @throws  ENOSYS  Support was excluded at compile time
+ * @throws  ENOMEM  Not enough memory available
+ * 
+ * @since  1.1
+ */
+LIBHASHSUM_NONNULL_
+int libhashsum_init_keccak_hasher2(struct libhashsum_hasher *this, const struct libhashsum_keccak_params *params); /* TODO man, test */
 
 /**
  * Create an initialised state for SHA3-224
