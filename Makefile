@@ -28,6 +28,7 @@ OBJ_PUBLIC =\
 	libhashsum_init_hasher.o\
 	libhashsum_get_algorithm_from_string.o\
 	libhashsum_init_hasher_from_string.o\
+	libhashsum_get_relative_performance.o\
 	libhashsum_init_md2_hasher.o\
 	libhashsum_init_md4_hasher.o\
 	libhashsum_init_md5_hasher.o\
