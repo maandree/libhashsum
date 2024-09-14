@@ -92,6 +92,8 @@ keccak(int (*initfunc)(struct libhashsum_hasher *, const struct libhashsum_kecca
 			break;
 		if (*p++ != ',')
 			goto einval;
+		while (*p == ' ')
+			p++;
 	}
 	if (p[1])
 		goto einval;
@@ -256,6 +258,8 @@ next:
 
 	if (*p == ',') {
 		p++;
+		while (*p == ' ')
+			p++;
 		goto next;
 	}
 
